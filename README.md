@@ -196,16 +196,7 @@ This project is intended for educational, academic, and research purposes.
 
 ---
 
-## 👩‍💻 Author
-
-**Bhavna Prakash**
-
-Computer Engineering Student
-
-🔗 **GitHub:** https://github.com/prakashbhavnak
-
-🔗 **LinkedIn:** https://www.linkedin.com/in/bhavnaprakash11
-
+#
 ---
 
 ⭐ If you found this project useful, consider giving it a **Star** on GitHub!
